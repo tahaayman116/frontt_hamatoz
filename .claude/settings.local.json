@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ref3y-hamatoz-api.hf.space)"
+    ]
+  }
+}
